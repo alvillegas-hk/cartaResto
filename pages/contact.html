@@ -1,0 +1,93 @@
+<div class="title-page">
+  <h2>Contacto</h2>
+</div>
+
+<section class="center-wrap">
+  <div class="card">
+    <h3>Escribinos</h3>
+    <p class="sub">
+      Reservas, eventos o consultas. Te respondemos a la brevedad.
+    </p>
+
+    <form id="contactForm" method="post" novalidate>
+      <div class="grid">
+        <div class="field">
+          <label for="nombre">Nombre y Apellido</label>
+          <input
+            id="nombre"
+            name="nombre"
+            type="text"
+            placeholder="Pepe Argento"
+            required
+            autocomplete="name"
+          />
+          <small class="error" data-error-for="nombre"></small>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="pepe@gmail.com"
+            required
+            autocomplete="email"
+          />
+          <small class="error" data-error-for="email"></small>
+        </div>
+
+        <div class="field">
+          <label for="telefono">Teléfono (opcional)</label>
+          <input
+            id="telefono"
+            name="telefono"
+            type="tel"
+            placeholder="1155445511"
+            min="6"
+            max="20"
+            inputmode="tel"
+            required
+            autocomplete="tel"
+          />
+          <small class="error" data-error-for="telefono"></small>
+        </div>
+
+        <div class="field">
+          <label for="motivo">Motivo</label>
+          <select id="motivo" name="motivo" required>
+            <option value="" disabled selected>Selecciona una opcion</option>
+            <option value="reserva">Reserva</option>
+            <option value="evento">Evento</option>
+            <option value="consulta">Consulta general</option>
+            <option value="otros">Otros</option>
+          </select>
+          <small class="error" data-error-for="motivo"></small>
+        </div>
+
+        <div class="field field-full">
+          <label for="mensaje">Mensaje</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            rows="5"
+            placeholder="Comentanos tu opinion"
+            required
+          ></textarea>
+          <small class="error" data-error-for="mensaje"></small>
+        </div>
+
+        <div class="field field-full chk">
+          <label class="checkbox">
+            <input id="acepto" name="acepto" type="checkbox" required />
+            <span>Acepto ser contactado por el Resto Bar</span>
+          </label>
+          <small class="error" data-error-for="acepto"></small>
+        </div>
+      </div>
+
+      <button class="btn" type="submit">Enviar</button>
+      <p id="formMsg" class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
